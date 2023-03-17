@@ -15,9 +15,14 @@ using the notary certificate associated with the notary key that was used to sig
 
 ![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Pyramid.jpg)
 
-### An Example Document
-To whet your appetite, here is a short example document that demonstrates the
-use of some of the more common component types available in the framework:
+As shown in the diagram above, the digital notary depends on a
+[component framework](https://github.com/bali-nebula/specifications/wiki/Language-Specification)
+that defines each of the entity types that are used to create documents.
+
+### An Example Notarized Document
+To whet your appetite, here is a short example document that has been notarized
+and shows the general structure of the document itself as well as the attributes
+that make up the notary seal:
 ```
 [
     $document: [
@@ -50,7 +55,11 @@ use of some of the more common component types available in the framework:
 ```
 
 ### In Summary
-TBD...
+The Go Component Framework allows us, using Bali, to define documents that can
+capture an endless range of information and processes. These documents can then
+be digitally notarized (signed) using the Go Digital Notary to certify who
+created the document, and ensure that the document cannot be
+modified—accidentally or otherwise—without the changes being detected.
 
 To dive in deeper on the parts of the project that interest you most, click on
 links listed in the side bar in the upper right corner [↗️](Home) of this page.
