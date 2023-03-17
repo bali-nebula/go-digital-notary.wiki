@@ -6,18 +6,19 @@ you are interested in this project or have suggestions on how to improve it feel
 free to contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### Welcome
-The _Go Digital Notary_ project provides digital signing and validation capabilities for
-documents managed by the
-_Bali Nebula™_ cloud-based operating system. The documents are structured using
+The _Go Digital Notary_ project provides digital signing and validation
+capabilities for documents managed by the _Bali Nebula™_ cloud-based operating
+system. The documents are structured using
 [Bali Document Notation™](https://github.com/bali-nebula/specifications/wiki/Language-Specification)
-("Bali" for short) and contain notary seals that can be used to validate their contents
-using the notary certificate associated with the notary key that was used to sign the document.
+("Bali" for short) and contain notary seals that can be used to validate their
+contents using the notary certificate associated with the notary key that was
+used to sign the document.
 
 ![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Pyramid.jpg)
 
-As shown in the diagram above, the digital notary depends on a
-[component framework](https://github.com/bali-nebula/specifications/wiki/Language-Specification)
-that defines each of the entity types that are used to create documents.
+As shown in the diagram above, the digital notary depends on the
+[Go Component Framework](https://github.com/bali-nebula/go-component-framework/wiki/Home)
+project that defines each of the entity types that are used to create documents.
 
 ### An Example Notarized Document
 To whet your appetite, here is a short example document that has been notarized
@@ -32,34 +33,35 @@ that make up the notary seal:
         $amount: 4.95($currency: $USD)
     ](
         $type: /bali/examples/Document/v1.2.3
-        $tag: #G2RBJVPV8V0TF6Z36CQDN6HSGLMN8G0D
-        $version: v1.2
+        $tag: #XTP87SW68HGL5NM7DRFDVG96M7SNFL2L
+        $version: v1
         $permissions: /bali/permissions/public/v1
     )
-    $account: #FBZ963L01J6DPTRWVBVC05NXHHSS4PGZ
+    $account: #X26VFJ2FYXNR8HF2VQ9MHGB27GP0YBN3
     $protocol: v1
     $certificate: [
-        $tag: #KA8QRFVPC2T84WBPWYB14R420DMSKFAG
+        $tag: #ZT9MD4R97JJQX3XQ4HNR333SQR9VVFFK
         $version: v1
         $protocol: v1
         $digest: '>
-            A1bw0cuJzx/LT7UdPS/3gDcQHQRfKj9aoCL5f2moxYpN5GVXiQnQYkO0pseN
-            QtBT4/xVi4KpFuAyBZiUtIMMvA
+            QGVSF7a9yPbzVegzsYvuH3SxsqJBdHEah2qsUUfC7XkF/CkcN9bma6oQL/Dj
+            90HyazvrWPEzxFeC04sIoh53bg
         <'
     ]($type: /bali/types/documents/Citation/v1)
     $signature: '>
-        quwsjr2ARsZ6GU7s/vWUoUqiDfw5UoFoE3v47JixEkoFExfVjhTJ+Nyw18Vh
-        kFk3xKWgjXJ5NAmSuj2p+0S2Bw
+        QDDdO9L5Ki2GK+tnUb2K2SzB991AuTyVBdMK9vzQMuYNBOD6rcukQ1poGKcy
+        BWfzAKwhozCK2/NUK0KWhz3iDg
     <'
 ]($type: /bali/types/documents/Contract/v1)
 ```
 
 ### In Summary
-The Go Component Framework allows us, using Bali, to define documents that can
-capture an endless range of information and processes. These documents can then
-be digitally notarized (signed) using the Go Digital Notary to certify who
-created the document, and ensure that the document cannot be
-modified—accidentally or otherwise—without the changes being detected.
+The [Go Component Framework](https://github.com/bali-nebula/go-component-framework/wiki/Home)
+allows us, using Bali, to define documents that can capture an endless range of
+information and processes. These documents can then be digitally notarized
+(signed) using the [Go Digital Notary](Home) to certify who created the
+document, and ensure that the document cannot be modified—accidentally or
+otherwise—without the changes being detected.
 
 To dive in deeper on the parts of the project that interest you most, click on
 links listed in the side bar in the upper right corner [↗️](Home) of this page.
