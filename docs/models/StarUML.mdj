@@ -805,7 +805,7 @@
 											"font": "Arial;13;0",
 											"left": 196,
 											"top": 205,
-											"width": 105.125,
+											"width": 121.01953125,
 											"height": 13,
 											"text": "«interface»"
 										},
@@ -819,7 +819,7 @@
 											"font": "Arial;13;1",
 											"left": 196,
 											"top": 220,
-											"width": 105.125,
+											"width": 121.01953125,
 											"height": 13,
 											"text": "Binding"
 										},
@@ -857,7 +857,7 @@
 									"font": "Arial;13;0",
 									"left": 191,
 									"top": 200,
-									"width": 115.125,
+									"width": 131.01953125,
 									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGG9cfxZ64nqXo="
@@ -912,7 +912,7 @@
 											"font": "Arial;13;0",
 											"left": 196,
 											"top": 243,
-											"width": 119.125,
+											"width": 135.01953125,
 											"height": 13,
 											"text": "+GetKey(): K",
 											"horizontalAlignment": 0
@@ -930,9 +930,9 @@
 											"font": "Arial;13;0",
 											"left": 196,
 											"top": 258,
-											"width": 119.125,
+											"width": 135.01953125,
 											"height": 13,
-											"text": "+GetValue(): null",
+											"text": "+GetValue(): V",
 											"horizontalAlignment": 0
 										},
 										{
@@ -948,9 +948,9 @@
 											"font": "Arial;13;0",
 											"left": 196,
 											"top": 273,
-											"width": 119.125,
+											"width": 135.01953125,
 											"height": 13,
-											"text": "+SetValue(value)",
+											"text": "+SetValue(value: V)",
 											"horizontalAlignment": 0
 										}
 									],
@@ -958,7 +958,7 @@
 									"font": "Arial;13;0",
 									"left": 191,
 									"top": 238,
-									"width": 129.125,
+									"width": 145.01953125,
 									"height": 53
 								},
 								{
@@ -999,7 +999,7 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 276.4287109375,
+											"left": 292.3232421875,
 											"top": 172,
 											"width": 47.6962890625,
 											"height": 13,
@@ -1017,7 +1017,7 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 276.4287109375,
+											"left": 292.3232421875,
 											"top": 187,
 											"width": 47.6962890625,
 											"height": 13,
@@ -1027,7 +1027,7 @@
 									],
 									"fillColor": "#d8e5ff",
 									"font": "Arial;13;0",
-									"left": 271.4287109375,
+									"left": 287.3232421875,
 									"top": 167,
 									"width": 57.6962890625,
 									"height": 38
@@ -1038,7 +1038,7 @@
 							"containerChangeable": true,
 							"left": 191,
 							"top": 167,
-							"width": 139.125,
+							"width": 155.01953125,
 							"height": 124,
 							"autoResize": true,
 							"stereotypeDisplay": "decoration-label",
@@ -1087,8 +1087,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 141,
+											"left": 429,
+											"top": 142,
 											"width": 305.28564453125,
 											"height": 13,
 											"text": "«interface»"
@@ -1101,8 +1101,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;1",
-											"left": 380,
-											"top": 156,
+											"left": 429,
+											"top": 157,
 											"width": 305.28564453125,
 											"height": 13,
 											"text": "Associative"
@@ -1116,8 +1116,8 @@
 											"visible": false,
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 1,
-											"top": -1415,
+											"left": 99,
+											"top": -1413,
 											"width": 109.8017578125,
 											"height": 13,
 											"text": "(from Abstractions)"
@@ -1131,16 +1131,16 @@
 											"visible": false,
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 1,
-											"top": -1415,
+											"left": 99,
+											"top": -1413,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
 									],
 									"fillColor": "#d8e5ff",
 									"font": "Arial;13;0",
-									"left": 375,
-									"top": 136,
+									"left": 424,
+									"top": 137,
 									"width": 315.28564453125,
 									"height": 38,
 									"stereotypeLabel": {
@@ -1168,8 +1168,8 @@
 									"visible": false,
 									"fillColor": "#d8e5ff",
 									"font": "Arial;13;0",
-									"left": -16,
-									"top": -580,
+									"left": 33,
+									"top": -579,
 									"width": 10,
 									"height": 10
 								},
@@ -1194,11 +1194,11 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 179,
+											"left": 429,
+											"top": 180,
 											"width": 319.28564453125,
 											"height": 13,
-											"text": "+GetValue(): null",
+											"text": "+GetValue(): ComponentLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1212,8 +1212,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 194,
+											"left": 429,
+											"top": 195,
 											"width": 319.28564453125,
 											"height": 13,
 											"text": "+SetValue(key: K, value: V)",
@@ -1230,8 +1230,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 209,
+											"left": 429,
+											"top": 210,
 											"width": 319.28564453125,
 											"height": 13,
 											"text": "+GetKeys(): Sequential[K]",
@@ -1248,8 +1248,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 224,
+											"left": 429,
+											"top": 225,
 											"width": 319.28564453125,
 											"height": 13,
 											"text": "+GetValues(keys: Sequential[K]): Sequential[V]",
@@ -1266,8 +1266,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 239,
+											"left": 429,
+											"top": 240,
 											"width": 319.28564453125,
 											"height": 13,
 											"text": "+RemoveValue(key: K): V",
@@ -1284,8 +1284,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 254,
+											"left": 429,
+											"top": 255,
 											"width": 319.28564453125,
 											"height": 13,
 											"text": "+RemoveValues(keys: Sequential[K]): Sequential[V]",
@@ -1302,8 +1302,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 380,
-											"top": 269,
+											"left": 429,
+											"top": 270,
 											"width": 319.28564453125,
 											"height": 13,
 											"text": "+RemoveAll()",
@@ -1312,8 +1312,8 @@
 									],
 									"fillColor": "#d8e5ff",
 									"font": "Arial;13;0",
-									"left": 375,
-									"top": 174,
+									"left": 424,
+									"top": 175,
 									"width": 329.28564453125,
 									"height": 113
 								},
@@ -1329,8 +1329,8 @@
 									"visible": false,
 									"fillColor": "#d8e5ff",
 									"font": "Arial;13;0",
-									"left": -16,
-									"top": -580,
+									"left": 33,
+									"top": -579,
 									"width": 10,
 									"height": 10
 								},
@@ -1355,8 +1355,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 660.58935546875,
-											"top": 108,
+											"left": 709.58935546875,
+											"top": 109,
 											"width": 47.6962890625,
 											"height": 13,
 											"text": "K: Key",
@@ -1373,8 +1373,8 @@
 											},
 											"fillColor": "#d8e5ff",
 											"font": "Arial;13;0",
-											"left": 660.58935546875,
-											"top": 123,
+											"left": 709.58935546875,
+											"top": 124,
 											"width": 47.6962890625,
 											"height": 13,
 											"text": "V: Value",
@@ -1383,8 +1383,8 @@
 									],
 									"fillColor": "#d8e5ff",
 									"font": "Arial;13;0",
-									"left": 655.58935546875,
-									"top": 103,
+									"left": 704.58935546875,
+									"top": 104,
 									"width": 57.6962890625,
 									"height": 38
 								}
@@ -1392,8 +1392,8 @@
 							"fillColor": "#d8e5ff",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 375,
-							"top": 103,
+							"left": 424,
+							"top": 104,
 							"width": 339.28564453125,
 							"height": 184,
 							"autoResize": true,
@@ -1975,6 +1975,9 @@
 									"_parent": {
 										"$ref": "AAAAAAGGwaqVK26C0bA="
 									},
+									"type": {
+										"$ref": "AAAAAAGGwatxc26N7sM="
+									},
 									"direction": "return"
 								}
 							]
@@ -1993,7 +1996,10 @@
 									"_parent": {
 										"$ref": "AAAAAAGGwaqVK26Dnzw="
 									},
-									"name": "value"
+									"name": "value",
+									"type": {
+										"$ref": "AAAAAAGGwatxc26N7sM="
+									}
 								}
 							]
 						}
@@ -2042,6 +2048,9 @@
 									"_id": "AAAAAAGGwb4OXXAdFaA=",
 									"_parent": {
 										"$ref": "AAAAAAGGwb4OXXAcWEE="
+									},
+									"type": {
+										"$ref": "AAAAAAGGw8kC99Pdd+M="
 									},
 									"direction": "return"
 								}
@@ -2923,7 +2932,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Records",
+					"name": "Documents",
 					"ownedViews": [
 						{
 							"_type": "UMLInterfaceView",
@@ -3064,7 +3073,7 @@
 											"top": 67,
 											"width": 216.4296875,
 											"height": 13,
-											"text": "+GetDocument(): DocumentLike",
+											"text": "+GetRecord(): RecordLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -4819,7 +4828,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "DocumentLike",
+					"name": "RecordLike",
 					"ownedElements": [
 						{
 							"_type": "UMLGeneralization",
@@ -5137,7 +5146,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG8ePBmKZSbNY="
 							},
-							"name": "GetDocument",
+							"name": "GetRecord",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -5666,7 +5675,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG8evr3ae1f/Y="
 							},
-							"name": "GenerateCredentials",
+							"name": "GenerateCredential",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -5698,7 +5707,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG8evr3ae1f/Y="
 							},
-							"name": "NotarizeDocument",
+							"name": "NotarizeRecord",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -5717,7 +5726,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGG9Zyjpqm3Re4="
 									},
-									"name": "document",
+									"name": "record",
 									"type": {
 										"$ref": "AAAAAAGG8dv5TKYbh8k="
 									}
@@ -5771,7 +5780,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG8evr3ae1f/Y="
 							},
-							"name": "CiteDocument",
+							"name": "CiteRecord",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -5790,7 +5799,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGG9Z+eOandGRA="
 									},
-									"name": "document",
+									"name": "record",
 									"type": {
 										"$ref": "AAAAAAGG8dv5TKYbh8k="
 									}
@@ -5831,7 +5840,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGG9aCo+anvpKQ="
 									},
-									"name": "document",
+									"name": "record",
 									"type": {
 										"$ref": "AAAAAAGG8dv5TKYbh8k="
 									}
@@ -7109,7 +7118,7 @@
 											"top": 67,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+GenerateCredentials(salt: BinaryLike): ContractLike",
+											"text": "+GenerateCredential(salt: BinaryLike): ContractLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -7127,7 +7136,7 @@
 											"top": 82,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+NotarizeDocument(document: DocumentLike): ContractLike",
+											"text": "+NotarizeRecord(record: RecordLike): ContractLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -7163,7 +7172,7 @@
 											"top": 112,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+CiteDocument(document: DocumentLike): CitationLike",
+											"text": "+CiteRecord(record: RecordLike): CitationLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -7181,7 +7190,7 @@
 											"top": 127,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+CitationMatches(citation: CitationLike, document: DocumentLike): bool",
+											"text": "+CitationMatches(citation: CitationLike, record: RecordLike): bool",
 											"horizontalAlignment": 0
 										}
 									],
@@ -7302,199 +7311,6 @@
 					},
 					"name": "Entity",
 					"isAbstract": true
-				},
-				{
-					"_type": "UMLInterface",
-					"_id": "AAAAAAGG+i/oIYxdn3Y=",
-					"_parent": {
-						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
-					},
-					"name": "Encapsulated",
-					"operations": [
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxe1Vw=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "GetEntity",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxfBXo=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxe1Vw="
-									},
-									"type": {
-										"$ref": "AAAAAAGG+i9igoxHsxY="
-									},
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxgU9g=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "SetEntity",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxha5M=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxgU9g="
-									},
-									"name": "entity",
-									"type": {
-										"$ref": "AAAAAAGG+i9igoxHsxY="
-									}
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxighA=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "Extract<Type>",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxjkeQ=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxighA="
-									},
-									"type": "<Type>Like",
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxkbFc=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "IsParameterized",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxlba8=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxkbFc="
-									},
-									"type": "bool",
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxmK+s=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "GetContext",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxnsko=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxmK+s="
-									},
-									"type": {
-										"$ref": "AAAAAAGG27cp7MrRdXE="
-									},
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxoZqA=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "SetContext",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxpzoU=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxoZqA="
-									},
-									"name": "context",
-									"type": {
-										"$ref": "AAAAAAGG27cp7MrRdXE="
-									}
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxq8RI=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "IsAnnotated",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxrytE=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxq8RI="
-									},
-									"type": "bool",
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxsdtM=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "GetNote",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxtyNc=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxsdtM="
-									},
-									"type": {
-										"$ref": "AAAAAAGG+i1gfIw97L0="
-									},
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGG+i/oIYxurn4=",
-							"_parent": {
-								"$ref": "AAAAAAGG+i/oIYxdn3Y="
-							},
-							"name": "SetNote",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGG+i/oIYxvjX4=",
-									"_parent": {
-										"$ref": "AAAAAAGG+i/oIYxurn4="
-									},
-									"name": "note",
-									"type": {
-										"$ref": "AAAAAAGG+i1gfIw97L0="
-									}
-								}
-							]
-						}
-					]
 				}
 			]
 		},
@@ -7504,7 +7320,7 @@
 			"_parent": {
 				"$ref": "AAAAAAFF+h6SjaM2Hec="
 			},
-			"name": "Records",
+			"name": "Documents",
 			"ownedElements": [
 				{
 					"_type": "UMLClassDiagram",
@@ -8445,7 +8261,7 @@
 											"top": -24,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -10693,7 +10509,7 @@
 											"top": 96,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -11422,7 +11238,7 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -405,
+											"left": -387,
 											"top": 252,
 											"height": 13
 										},
@@ -11435,11 +11251,11 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;1",
-											"left": 20,
+											"left": 29,
 											"top": 503,
-											"width": 872.5107421875,
+											"width": 837.8271484375,
 											"height": 13,
-											"text": "Document"
+											"text": "Record"
 										},
 										{
 											"_type": "LabelView",
@@ -11451,11 +11267,11 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -405,
+											"left": -387,
 											"top": 252,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -11467,7 +11283,7 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -405,
+											"left": -387,
 											"top": 252,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -11476,9 +11292,9 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 15,
+									"left": 24,
 									"top": 496,
-									"width": 882.5107421875,
+									"width": 847.8271484375,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGG+nejR4+YTmU="
@@ -11506,7 +11322,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 15,
+									"left": 24,
 									"top": 521,
 									"width": 592.0546875,
 									"height": 10
@@ -11533,21 +11349,21 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": 20,
+											"left": 29,
 											"top": 526,
-											"width": 872.5107421875,
+											"width": 837.8271484375,
 											"height": 13,
 											"underline": true,
-											"text": "+Document(attributes: CatalogLike, type: TypeLike, tag: TagLike, version: VersionLike, permissions: MonikerLike, previous: CitationLike): DocumentLike",
+											"text": "+Record(attributes: CatalogLike, type: TypeLike, tag: TagLike, version: VersionLike, permissions: MonikerLike, previous: CitationLike): RecordLike",
 											"horizontalAlignment": 0
 										}
 									],
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 15,
+									"left": 24,
 									"top": 521,
-									"width": 882.5107421875,
+									"width": 847.8271484375,
 									"height": 23
 								},
 								{
@@ -11563,7 +11379,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": -203,
+									"left": -194,
 									"top": 151,
 									"width": 10,
 									"height": 10
@@ -11581,7 +11397,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": -203,
+									"left": -194,
 									"top": 151,
 									"width": 10,
 									"height": 10
@@ -11591,9 +11407,9 @@
 							"fontColor": "#ffffff",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 15,
+							"left": 24,
 							"top": 496,
-							"width": 882.5107421875,
+							"width": 847.8271484375,
 							"height": 48,
 							"autoResize": true,
 							"nameCompartment": {
@@ -11715,7 +11531,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGG9dF+xK6uB0Q="
 					},
-					"name": "Documents",
+					"name": "Records",
 					"ownedViews": [
 						{
 							"_type": "UMLInterfaceView",
@@ -12445,7 +12261,7 @@
 											"top": 268,
 											"width": 119.8017578125,
 											"height": 13,
-											"text": "DocumentLike"
+											"text": "RecordLike"
 										},
 										{
 											"_type": "LabelView",
@@ -12901,7 +12717,7 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -404,
+											"left": -388,
 											"top": 14,
 											"height": 13
 										},
@@ -12914,11 +12730,11 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;1",
-											"left": 21,
+											"left": 29,
 											"top": 359,
-											"width": 872.5107421875,
+											"width": 837.8271484375,
 											"height": 13,
-											"text": "Document"
+											"text": "Record"
 										},
 										{
 											"_type": "LabelView",
@@ -12930,11 +12746,11 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -404,
+											"left": -388,
 											"top": 14,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -12946,7 +12762,7 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -404,
+											"left": -388,
 											"top": 14,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -12955,9 +12771,9 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 16,
+									"left": 24,
 									"top": 352,
-									"width": 882.5107421875,
+									"width": 847.8271484375,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGG9e81ALNrMt0="
@@ -12985,7 +12801,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 16,
+									"left": 24,
 									"top": 377,
 									"width": 592.0546875,
 									"height": 10
@@ -13012,21 +12828,21 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": 21,
+											"left": 29,
 											"top": 382,
-											"width": 872.5107421875,
+											"width": 837.8271484375,
 											"height": 13,
 											"underline": true,
-											"text": "+Document(attributes: CatalogLike, type: TypeLike, tag: TagLike, version: VersionLike, permissions: MonikerLike, previous: CitationLike): DocumentLike",
+											"text": "+Record(attributes: CatalogLike, type: TypeLike, tag: TagLike, version: VersionLike, permissions: MonikerLike, previous: CitationLike): RecordLike",
 											"horizontalAlignment": 0
 										}
 									],
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 16,
+									"left": 24,
 									"top": 377,
-									"width": 882.5107421875,
+									"width": 847.8271484375,
 									"height": 23
 								},
 								{
@@ -13042,7 +12858,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": -202,
+									"left": -194,
 									"top": 7,
 									"width": 10,
 									"height": 10
@@ -13060,7 +12876,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": -202,
+									"left": -194,
 									"top": 7,
 									"width": 10,
 									"height": 10
@@ -13070,9 +12886,9 @@
 							"fontColor": "#ffffff",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 16,
+							"left": 24,
 							"top": 352,
-							"width": 882.5107421875,
+							"width": 847.8271484375,
 							"height": 48,
 							"autoResize": true,
 							"nameCompartment": {
@@ -13794,7 +13610,7 @@
 											"top": 82,
 											"width": 216.4296875,
 											"height": 13,
-											"text": "+GetDocument(): DocumentLike",
+											"text": "+GetRecord(): RecordLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -14592,7 +14408,7 @@
 											"font": "Arial;13;1",
 											"left": 29,
 											"top": 359,
-											"width": 663.69189453125,
+											"width": 626.107421875,
 											"height": 13,
 											"text": "Contract"
 										},
@@ -14610,7 +14426,7 @@
 											"top": -34,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -14633,7 +14449,7 @@
 									"font": "Arial;13;0",
 									"left": 24,
 									"top": 352,
-									"width": 673.69189453125,
+									"width": 636.107421875,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGG9iE+77TYq64="
@@ -14690,10 +14506,10 @@
 											"font": "Arial;13;0",
 											"left": 29,
 											"top": 382,
-											"width": 663.69189453125,
+											"width": 626.107421875,
 											"height": 13,
 											"underline": true,
-											"text": "+Contract(document: DocumentLike, account: TagLike, protocol: VersionLike, certificate: CitationLike): ContractLike",
+											"text": "+Contract(record: RecordLike, account: TagLike, protocol: VersionLike, certificate: CitationLike): ContractLike",
 											"horizontalAlignment": 0
 										}
 									],
@@ -14702,7 +14518,7 @@
 									"font": "Arial;13;0",
 									"left": 24,
 									"top": 377,
-									"width": 673.69189453125,
+									"width": 636.107421875,
 									"height": 23
 								},
 								{
@@ -14748,7 +14564,7 @@
 							"containerChangeable": true,
 							"left": 24,
 							"top": 352,
-							"width": 673.69189453125,
+							"width": 636.107421875,
 							"height": 48,
 							"autoResize": true,
 							"nameCompartment": {
@@ -16500,7 +16316,7 @@
 											"top": 78,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -17229,7 +17045,7 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -405,
+											"left": -387,
 											"top": 282,
 											"height": 13
 										},
@@ -17242,11 +17058,11 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;1",
-											"left": 20,
+											"left": 29,
 											"top": 471,
-											"width": 872.5107421875,
+											"width": 837.8271484375,
 											"height": 13,
-											"text": "Document"
+											"text": "Record"
 										},
 										{
 											"_type": "LabelView",
@@ -17258,11 +17074,11 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -405,
+											"left": -387,
 											"top": 282,
 											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -17274,7 +17090,7 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": -405,
+											"left": -387,
 											"top": 282,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -17283,9 +17099,9 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 15,
+									"left": 24,
 									"top": 464,
-									"width": 882.5107421875,
+									"width": 847.8271484375,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGG+oddO4/r6ok="
@@ -17313,7 +17129,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 15,
+									"left": 24,
 									"top": 489,
 									"width": 592.0546875,
 									"height": 10
@@ -17340,21 +17156,21 @@
 											"fillColor": "#952bff",
 											"fontColor": "#ffffff",
 											"font": "Arial;13;0",
-											"left": 20,
+											"left": 29,
 											"top": 494,
-											"width": 872.5107421875,
+											"width": 837.8271484375,
 											"height": 13,
 											"underline": true,
-											"text": "+Document(attributes: CatalogLike, type: TypeLike, tag: TagLike, version: VersionLike, permissions: MonikerLike, previous: CitationLike): DocumentLike",
+											"text": "+Record(attributes: CatalogLike, type: TypeLike, tag: TagLike, version: VersionLike, permissions: MonikerLike, previous: CitationLike): RecordLike",
 											"horizontalAlignment": 0
 										}
 									],
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": 15,
+									"left": 24,
 									"top": 489,
-									"width": 882.5107421875,
+									"width": 847.8271484375,
 									"height": 23
 								},
 								{
@@ -17370,7 +17186,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": -203,
+									"left": -194,
 									"top": 119,
 									"width": 10,
 									"height": 10
@@ -17388,7 +17204,7 @@
 									"fillColor": "#952bff",
 									"fontColor": "#ffffff",
 									"font": "Arial;13;0",
-									"left": -203,
+									"left": -194,
 									"top": 119,
 									"width": 10,
 									"height": 10
@@ -17398,9 +17214,9 @@
 							"fontColor": "#ffffff",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 15,
+							"left": 24,
 							"top": 464,
-							"width": 882.5107421875,
+							"width": 847.8271484375,
 							"height": 48,
 							"autoResize": true,
 							"nameCompartment": {
@@ -17440,7 +17256,7 @@
 										"$ref": "AAAAAAGG+oe8/5APzX4="
 									},
 									"font": "Arial;13;0",
-									"left": 365,
+									"left": 317,
 									"top": 432,
 									"width": 78.42529296875,
 									"height": 13,
@@ -17463,7 +17279,7 @@
 									},
 									"visible": null,
 									"font": "Arial;13;0",
-									"left": 389,
+									"left": 341,
 									"top": 432,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -17484,7 +17300,7 @@
 									},
 									"visible": false,
 									"font": "Arial;13;0",
-									"left": 345,
+									"left": 297,
 									"top": 433,
 									"height": 13,
 									"alpha": -1.5707963267948966,
@@ -17502,7 +17318,7 @@
 							"tail": {
 								"$ref": "AAAAAAGG9jAutbbTs7A="
 							},
-							"points": "360:415;360:464",
+							"points": "312:415;312:464",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGG+oe9AJAStfI="
@@ -18070,7 +17886,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGG9dF+xK6uB0Q="
 					},
-					"name": "Document",
+					"name": "Record",
 					"ownedElements": [
 						{
 							"_type": "UMLInterfaceRealization",
@@ -18093,7 +17909,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG9e7FTLNTsoA="
 							},
-							"name": "Document",
+							"name": "Record",
 							"isStatic": true,
 							"parameters": [
 								{
@@ -18226,7 +18042,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGG9h4t4bPhWK0="
 									},
-									"name": "document",
+									"name": "record",
 									"type": {
 										"$ref": "AAAAAAGG8dv5TKYbh8k="
 									}
@@ -18616,9 +18432,9 @@
 											"font": "Arial;13;0",
 											"left": -64,
 											"top": 66,
-											"width": 86.67724609375,
+											"width": 104.01904296875,
 											"height": 13,
-											"text": "(from Records)"
+											"text": "(from Documents)"
 										},
 										{
 											"_type": "LabelView",
@@ -21813,7 +21629,7 @@
 											"top": 82,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+GenerateCredentials(salt: BinaryLike): ContractLike",
+											"text": "+GenerateCredential(salt: BinaryLike): ContractLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -21831,7 +21647,7 @@
 											"top": 97,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+NotarizeDocument(document: DocumentLike): ContractLike",
+											"text": "+NotarizeRecord(record: RecordLike): ContractLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -21867,7 +21683,7 @@
 											"top": 127,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+CiteDocument(document: DocumentLike): CitationLike",
+											"text": "+CiteRecord(record: RecordLike): CitationLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -21885,7 +21701,7 @@
 											"top": 142,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+CitationMatches(citation: CitationLike, document: DocumentLike): bool",
+											"text": "+CitationMatches(citation: CitationLike, record: RecordLike): bool",
 											"horizontalAlignment": 0
 										}
 									],
