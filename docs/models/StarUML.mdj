@@ -3073,7 +3073,7 @@
 											"top": 67,
 											"width": 216.4296875,
 											"height": 13,
-											"text": "+GetRecord(): RecordLike",
+											"text": "+GetComponent(): ComponentLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5146,7 +5146,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG8ePBmKZSbNY="
 							},
-							"name": "GetRecord",
+							"name": "GetComponent",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -5155,7 +5155,7 @@
 										"$ref": "AAAAAAGG9YwN1aiZrD4="
 									},
 									"type": {
-										"$ref": "AAAAAAGG8dv5TKYbh8k="
+										"$ref": "AAAAAAGGw8kC99Pdd+M="
 									},
 									"direction": "return"
 								}
@@ -5707,7 +5707,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGG8evr3ae1f/Y="
 							},
-							"name": "NotarizeRecord",
+							"name": "NotarizeComponent",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -5726,9 +5726,9 @@
 									"_parent": {
 										"$ref": "AAAAAAGG9Zyjpqm3Re4="
 									},
-									"name": "record",
+									"name": "component",
 									"type": {
-										"$ref": "AAAAAAGG8dv5TKYbh8k="
+										"$ref": "AAAAAAGGw8kC99Pdd+M="
 									}
 								}
 							]
@@ -7136,7 +7136,7 @@
 											"top": 82,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+NotarizeRecord(record: RecordLike): ContractLike",
+											"text": "+NotarizeComponent(component: ComponentLike): ContractLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -13610,7 +13610,7 @@
 											"top": 82,
 											"width": 216.4296875,
 											"height": 13,
-											"text": "+GetRecord(): RecordLike",
+											"text": "+GetComponent(): ComponentLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -14408,7 +14408,7 @@
 											"font": "Arial;13;1",
 											"left": 29,
 											"top": 359,
-											"width": 626.107421875,
+											"width": 678.8818359375,
 											"height": 13,
 											"text": "Contract"
 										},
@@ -14449,7 +14449,7 @@
 									"font": "Arial;13;0",
 									"left": 24,
 									"top": 352,
-									"width": 636.107421875,
+									"width": 688.8818359375,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGG9iE+77TYq64="
@@ -14506,10 +14506,10 @@
 											"font": "Arial;13;0",
 											"left": 29,
 											"top": 382,
-											"width": 626.107421875,
+											"width": 678.8818359375,
 											"height": 13,
 											"underline": true,
-											"text": "+Contract(record: RecordLike, account: TagLike, protocol: VersionLike, certificate: CitationLike): ContractLike",
+											"text": "+Contract(component: ComponentLike, account: TagLike, protocol: VersionLike, certificate: CitationLike): ContractLike",
 											"horizontalAlignment": 0
 										}
 									],
@@ -14518,7 +14518,7 @@
 									"font": "Arial;13;0",
 									"left": 24,
 									"top": 377,
-									"width": 636.107421875,
+									"width": 688.8818359375,
 									"height": 23
 								},
 								{
@@ -14564,7 +14564,7 @@
 							"containerChangeable": true,
 							"left": 24,
 							"top": 352,
-							"width": 636.107421875,
+							"width": 688.8818359375,
 							"height": 48,
 							"autoResize": true,
 							"nameCompartment": {
@@ -18042,9 +18042,9 @@
 									"_parent": {
 										"$ref": "AAAAAAGG9h4t4bPhWK0="
 									},
-									"name": "record",
+									"name": "component",
 									"type": {
-										"$ref": "AAAAAAGG8dv5TKYbh8k="
+										"$ref": "AAAAAAGGw8kC99Pdd+M="
 									}
 								},
 								{
@@ -21647,7 +21647,7 @@
 											"top": 97,
 											"width": 431.72314453125,
 											"height": 13,
-											"text": "+NotarizeRecord(record: RecordLike): ContractLike",
+											"text": "+NotarizeComponent(component: ComponentLike): ContractLike",
 											"horizontalAlignment": 0
 										},
 										{
