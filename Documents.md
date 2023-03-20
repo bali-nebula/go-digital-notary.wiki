@@ -11,10 +11,27 @@ A document is a
 catalog component that is used to store information in the _Bali Nebula™_. The
 stored information is formatted using
 [Bali Document Notation™](https://github.com/bali-nebula/specifications/wiki/Language-Specification)
-("Bali" for short) and can be easily parsed back into a component.
+("Bali" for short) and can be easily parsed back into the same component.
 
 _Click on a specific document type heading below to get design and implementation
 details for that document type._
+
+### [Records](Records)
+A record is a component that captures the attributes about something in a way
+that allows it to be stored and managed as a document in the Bali Nebula™.
+Each record has a unique identification tag and version number to make it easy
+to access from the Bali Nebula™. If there is a previous version of the record
+with the same unique identification tag a [citation](Citations) to the previous
+version of the record is included.
+
+![Record](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Record.jpg)
+
+### [Citations](Citations)
+A citation document is used to cite a record that has been published in the
+Bali Nebula™. The citation contains a digital digest of the cited record which
+can be used to verify that the record has not been tampered with.
+
+![Citation](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Citation.jpg)
 
 ### [Certificates](Certificates)
 A certificate document captures the information about the public certificate
@@ -23,13 +40,6 @@ Bali Nebula™ and are accessible to anyone or any process running on the
 Internet.
 
 ![Certificate](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Certificate.jpg)
-
-### [Citations](Citations)
-A citation document is used to cite another document that has been published in the
-Bali Nebula™. The citation contains a digital digest of the cited document which
-can be used to verify that the document has not been tampered with.
-
-![Citation](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Citation.jpg)
 
 ### [Contracts](Contracts)
 A contract document contains a component and a notary seal for the component
@@ -43,9 +53,4 @@ A credential document is used to authenticate a person or process with the Bali
 Nebula™.
 
 ![Credential](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Credential.jpg)
-
-### [Records](Records)
-A record document stores the attributes for a specific type of thing.
-
-![Record](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Record.jpg)
 
