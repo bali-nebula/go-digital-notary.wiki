@@ -13,6 +13,8 @@ A document is a UTF-8 encoded string containing
 component. The component can in turn be formatted as the canonical UTF-8 encoded
 string for the component without losing any information during the round-trip.
 
+![Lifecycle](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Lifecycle.jpg)
+
 There are some component types that are commonly encountered when interacting
 with the Bali Nebula™ which stores components as documents in the cloud. The
 following sections provide an overview of these component types.
