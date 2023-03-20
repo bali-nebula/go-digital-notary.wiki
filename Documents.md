@@ -34,7 +34,7 @@ If there is a previous version of the record with the same unique identification
 tag a [citation](#Citations) to the previous version of the record is included in
 the record context.
 
-Here is an example of a record with no previous version:
+Here is an example of a transaction record:
 ```
 [
     $timestamp: <2022-06-03T07:39:54>
@@ -48,6 +48,8 @@ Here is an example of a record with no previous version:
     $permissions: /bali/permissions/public/v1
 )
 ```
+
+Since the record represents a transaction there is not previous version to cite.
 
 ### [Citations](Citations)
 A citation is also a catalog component and is used to cite a [record](#Records)
@@ -157,7 +159,9 @@ Here is a simple example of a notarized transaction contract:
 ]($type: /bali/types/documents/Contract/v1)
 ```
 
-The transaction record is the same as in the example [record](#Records).
+The transaction record is the same one used in the example [record](#Records)
+and was digitally signed using the private notary key associated with the
+public certificate shown in the example [certificate](#Certificates).
 
 ### [Credentials](Credentials)
 A credential is a simple [contract](#Contracts) that is used to authenticate a
