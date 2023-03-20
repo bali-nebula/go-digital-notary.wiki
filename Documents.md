@@ -32,9 +32,9 @@ can be used to verify that the document has not been tampered with.
 ![Citation](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Citation.jpg)
 
 ### [Contracts](Contracts)
-A contract document contains a digital record and a notary seal for the record
-that is used to confirm the owner of the digital record and verify that the
-record has not been tampered with.
+A contract document contains a component and a notary seal for the component
+that is used to confirm the owner of the component and verify that the component
+has not been tampered with.
 
 ![Contract](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Contract.jpg)
 
