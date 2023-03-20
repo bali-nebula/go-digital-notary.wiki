@@ -19,7 +19,7 @@ There are some component types that are commonly encountered when interacting
 with the Bali Nebula™ which stores components as documents in the cloud. The
 following sections provide an overview of these component types.
 
-_Click on a specific component type heading below to get design and
+⚠_Click on a specific component type heading below to get design and
 implementation details for that particular component type._
 
 ### [Records](Records)
