@@ -49,8 +49,8 @@ Here is an example of a simple transaction record:
 )
 ```
 
-Since the record represents a transaction, there is no previous version of the
-record to cite.
+Since the record represents a one-time transaction, there is no previous version
+of the record to cite.
 
 ### [Citations](Citations)
 A citation is also a document and is used to cite another [record](#Records).
