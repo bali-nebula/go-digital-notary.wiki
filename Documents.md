@@ -53,9 +53,9 @@ Since the record represents a one-time transaction, there is no previous version
 of the record to cite.
 
 ### [Citations](Citations)
-A citation is also a document and is used to cite another [record](#Records).
-The citation contains a digital digest of the cited record which can be used to
-verify that the cited record has not been tampered with.
+A citation is a document that is used to cite a [record](#Records). The citation
+contains a digital digest of the cited record which can be used to verify that
+the cited record has not been tampered with.
 
 ![Citation](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Citation.jpg)
 
