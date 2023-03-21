@@ -12,10 +12,16 @@ capabilities for components defined using the
 
 ![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Pyramid.jpg)
 
+Every component can be formatted as a canonical UTF-8 string using
+[Bali Document Notation™](https://github.com/bali-nebula/specifications/wiki/Language-Specification)
+("Bali" for short). A string in this format is called a _document_. It is
+actually the canonical [UTF-8 encoded bytes](https://en.wikipedia.org/wiki/UTF-8)
+for the document that are signed by the [Go Digital Notary](Home).
+
 ### An Example Notarized Document
 To whet your appetite, here is a short example transaction component that has
-been notarized and shows the general structure of the component itself as well
-as the additional attributes that make up the notary seal:
+been notarized and shows the general structure of the component itself, as well
+as the additional attributes that make up the _notary seal_:
 ```
 [
     $component: [
