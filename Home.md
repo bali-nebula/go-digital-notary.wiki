@@ -31,24 +31,24 @@ as the additional attributes that make up the _notary seal_:
         $amount: 4.95($currency: $USD)
     ](
         $type: /bali/examples/Record/v1.2.3
-        $tag: #02XT4F27AAKY7FDZH6CYMSAWS1STFQQ4
+        $tag: #2FACW01HDC0BQDFBA3NAQ8SWWJWMRCPA
         $version: v1
         $permissions: /bali/permissions/public/v1
     )
-    $account: #SZZP0K415DHMWNAS5KAF0HBVQGZXGDX2
+    $account: #D33SKKF2FV9BCWF6Z50CJ44A6W2FRW2P
     $protocol: v1
     $certificate: [
-        $tag: #51Z2YHBCN5GS9ARNFV34PPGD2HX0TXYK
+        $tag: #K188WR9SJJTYVWSDHBYSNM49CFX7MR15
         $version: v1
         $protocol: v1
         $digest: '>
-            LB4wXLwzvvE0+cleqkUhpe/HazJotFkXUjTCFe5yV5+b++di7CuYwzLw/yzb
-            XzEKswgJudPOClrh4ki/RVpSHA
+            1V4WXUtWRb2QNx7HiPUxfUIn0s4TIl5VOiKH/V8vFBxA2yEHZJNxcuReWGtP
+            WfbUm6ijoshY5mAGBLGf4wgpeQ
         <'
     ]($type: /bali/types/documents/Citation/v1)
     $signature: '>
-        pVhr23AkP35meV+XWB9p6/7EpMhhEKV0luzNjYiv+zjMdmSYId7k3Ri+ft5J
-        KM2TKvhVoJoNI3bgjKMdBdpICA
+        qvCmh+OeKKb6DOOU18PlNMNk5DidT01xcUPd9LTRyKGY06k0mSsRgA9lvGn/
+        Y25b8nAt/sFfen8UeBziue0qCQ
     <'
 ]($type: /bali/types/documents/Contract/v1)
 ```
