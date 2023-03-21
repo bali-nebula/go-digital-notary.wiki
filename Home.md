@@ -18,6 +18,8 @@ Every component can be formatted as a canonical UTF-8 string using
 actually the canonical [UTF-8 encoded bytes](https://en.wikipedia.org/wiki/UTF-8)
 for the document that are signed by the [Go Digital Notary](Home).
 
+![Overview](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Overview.jpg)
+
 ### An Example Notarized Document
 To whet your appetite, here is a short example transaction component that has
 been notarized and shows the general structure of the component itself, as well
