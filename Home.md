@@ -1,11 +1,11 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
-⚠
+⚠️
 _This project is still under development and is for reference purposes only. If
 you are interested in this project or have suggestions on how to improve it feel
 free to contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
-### Welcome
+## Welcome
 The _Go Digital Notary_ project provides digital signing and validation
 capabilities for components defined using the
 [Go Component Framework](https://github.com/bali-nebula/go-component-framework/wiki/Home).
@@ -20,7 +20,7 @@ for the document that are signed by the [Go Digital Notary](Home).
 
 ![Overview](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Overview.jpg)
 
-### An Example Notarized Document
+## An Example Notarized Document
 To whet your appetite, here is a short example transaction component that has
 been notarized and shows the general structure of the component itself, as well
 as the additional attributes that make up the _notary seal_:
@@ -55,7 +55,7 @@ as the additional attributes that make up the _notary seal_:
 ]($type: /bali/types/documents/Contract/v1)
 ```
 
-### In Summary
+## In Summary
 The [Go Component Framework](https://github.com/bali-nebula/go-component-framework/wiki/Home)
 allows us to define components that can capture an endless range of information
 and processes. These components can then be digitally notarized (signed) using
