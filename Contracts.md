@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="30%">
 
 ### [Overview](Documents)
 A contract is a document that attaches a notary seal to a component. The notary

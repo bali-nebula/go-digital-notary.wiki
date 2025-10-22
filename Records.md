@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="30%">
 
 ### [Overview](Documents)
 A record is a document that captures attributes about something in a way that it

@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="30%">
 
 ### [Overview](Documents)
 A certificate is a record that specifies the public key and security algorithms

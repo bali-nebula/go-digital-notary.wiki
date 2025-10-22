@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="30%">
 
 ### [Overview](Documents)
 A credential is a contract whose component is a binary string called a "salt"
