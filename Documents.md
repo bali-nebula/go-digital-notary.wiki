@@ -7,7 +7,7 @@ free to contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### [Overview](Home)
 A document is a UTF-8 encoded string containing 
-[Bali Document Notation™](https://github.com/bali-nebula/specifications/wiki/Language-Specification)
+[Bali Document Notation™](https://github.com/bali-nebula/go-document-notation/wiki/Language-Specification)
 ("Bali" for short). Each document can be transformed into its corresponding
 [Go Component Framework](https://github.com/bali-nebula/go-component-framework/wiki/Home)
 component and vice versa.
@@ -15,7 +15,7 @@ component and vice versa.
 ![Lifecycle](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/Lifecycle.jpg)
 
 There are some specific document types that are encountered when using the
-[Go Digital Notary](https://github.com/bali-nebula/go-digital-notary/wiki/Home).
+[digital notary](https://github.com/bali-nebula/go-digital-notary/wiki/Home).
 The following sections provide an overview of these document types.
 
 ✅
