@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDog.png" width="30%">
+[<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ⚠️
 _This project is still under development and is for reference purposes only. If
