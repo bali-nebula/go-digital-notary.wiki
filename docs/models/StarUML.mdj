@@ -9,7 +9,7 @@
 			"_parent": {
 				"$ref": "AAAAAAFF+h6SjaM2Hec="
 			},
-			"name": "Documents Package Model",
+			"name": "Components Package Model",
 			"ownedElements": [
 				{
 					"_type": "UMLClassDiagram",
@@ -946,7 +946,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "DocumentsPackageModel",
+					"name": "ComponentsPackageModel",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -1023,7 +1023,7 @@
 											"top": 31,
 											"width": 247,
 											"height": 13,
-											"text": "Documents Class Access"
+											"text": "Components Class Access"
 										},
 										{
 											"_type": "LabelView",
@@ -1036,9 +1036,9 @@
 											"font": "Arial;13;0",
 											"left": -118,
 											"top": -88,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -1335,9 +1335,9 @@
 											"font": "Arial;13;0",
 											"left": 174,
 											"top": -42,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -1581,9 +1581,9 @@
 											"font": "Arial;13;0",
 											"left": 22,
 											"top": 108,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -1809,9 +1809,9 @@
 											"font": "Arial;13;0",
 											"left": -1230,
 											"top": 278,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -2036,9 +2036,9 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": -44,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -2260,9 +2260,9 @@
 											"font": "Arial;13;0",
 											"left": -136,
 											"top": 126,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -2488,9 +2488,9 @@
 											"font": "Arial;13;0",
 											"left": -820,
 											"top": 302,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -3921,9 +3921,9 @@
 											"font": "Arial;13;0",
 											"left": -588,
 											"top": -104,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -4149,9 +4149,9 @@
 											"font": "Arial;13;0",
 											"left": 24,
 											"top": -164,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -4684,9 +4684,9 @@
 											"font": "Arial;13;0",
 											"left": -847,
 											"top": -676,
-											"width": 197.24072265625,
+											"width": 205.20068359375,
 											"height": 13,
-											"text": "(from Documents Package Model)"
+											"text": "(from Components Package Model)"
 										},
 										{
 											"_type": "LabelView",
@@ -8239,7 +8239,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Documents Class Access",
+					"name": "Components Class Access",
 					"ownedElements": [
 						{
 							"_type": "UMLAssociation",
@@ -10523,7 +10523,7 @@
 											"top": 69,
 											"width": 279,
 											"height": 13,
-											"text": "+SsmP1Class(): SsmSha512ClassLike",
+											"text": "+SsmSha512Class(): SsmSha512ClassLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -10541,25 +10541,7 @@
 											"top": 84,
 											"width": 279,
 											"height": 13,
-											"text": "+HsmP1Class(): HsmEd25519ClassLike",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGaQDUi1ny7/4o=",
-											"_parent": {
-												"$ref": "AAAAAAGaQCFj4T9SG2c="
-											},
-											"model": {
-												"$ref": "AAAAAAGaQDUizny2cic="
-											},
-											"fillColor": "#ffd8ff",
-											"font": "Arial;13;0",
-											"left": 325,
-											"top": 99,
-											"width": 279,
-											"height": 13,
-											"text": "+TsmP1Class(): TsmP1ClassLike",
+											"text": "+HsmEd25519Class(): HsmEd25519ClassLike",
 											"horizontalAlignment": 0
 										}
 									],
@@ -10568,7 +10550,7 @@
 									"left": 320,
 									"top": 49,
 									"width": 289,
-									"height": 68
+									"height": 53
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -10611,7 +10593,7 @@
 							"left": 320,
 							"top": 24,
 							"width": 289,
-							"height": 93,
+							"height": 78,
 							"nameCompartment": {
 								"$ref": "AAAAAAGaQCFj4D9MoeI="
 							},
@@ -10658,7 +10640,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": 165,
-											"top": 197,
+											"top": 157,
 											"width": 575.32666015625,
 											"height": 13,
 											"text": "«interface»"
@@ -10672,7 +10654,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;3",
 											"left": 165,
-											"top": 212,
+											"top": 172,
 											"width": 575.32666015625,
 											"height": 13,
 											"text": "DigitalNotaryClassLike"
@@ -10687,7 +10669,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": -95,
-											"top": -757,
+											"top": -837,
 											"width": 171.96435546875,
 											"height": 13,
 											"text": "(from Agents Package Model)"
@@ -10702,7 +10684,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": -95,
-											"top": -757,
+											"top": -837,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
@@ -10710,7 +10692,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 160,
-									"top": 192,
+									"top": 152,
 									"width": 585.32666015625,
 									"height": 38,
 									"stereotypeLabel": {
@@ -10739,7 +10721,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": -66,
-									"top": -193,
+									"top": -233,
 									"width": 10,
 									"height": 10
 								},
@@ -10765,7 +10747,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
 											"left": 165,
-											"top": 235,
+											"top": 195,
 											"width": 599.32666015625,
 											"height": 13,
 											"text": "+DigitalNotary(owner: TagLike, ssm: Trusted, hsm: Hardened, certificate: CitationLike): DigitalNotaryLike",
@@ -10775,7 +10757,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 160,
-									"top": 230,
+									"top": 190,
 									"width": 609.32666015625,
 									"height": 23
 								},
@@ -10792,7 +10774,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": -66,
-									"top": -193,
+									"top": -233,
 									"width": 10,
 									"height": 10
 								},
@@ -10809,7 +10791,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": -66,
-									"top": -193,
+									"top": -233,
 									"width": 10,
 									"height": 10
 								}
@@ -10818,7 +10800,7 @@
 							"font": "Arial;13;0",
 							"containerChangeable": true,
 							"left": 160,
-							"top": 192,
+							"top": 152,
 							"width": 609.32666015625,
 							"height": 61,
 							"stereotypeDisplay": "decoration-label",
@@ -10868,7 +10850,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": 197,
-											"top": 285,
+											"top": 245,
 											"width": 207,
 											"height": 13,
 											"text": "«interface»"
@@ -10882,7 +10864,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;3",
 											"left": 197,
-											"top": 300,
+											"top": 260,
 											"width": 207,
 											"height": 13,
 											"text": "SsmSha512ClassLike"
@@ -10897,7 +10879,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": -333,
-											"top": 5,
+											"top": -75,
 											"width": 171.96435546875,
 											"height": 13,
 											"text": "(from Agents Package Model)"
@@ -10912,7 +10894,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": -333,
-											"top": 5,
+											"top": -75,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
@@ -10920,7 +10902,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 192,
-									"top": 280,
+									"top": 240,
 									"width": 217,
 									"height": 38,
 									"stereotypeLabel": {
@@ -10949,7 +10931,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": -192,
-									"top": 188,
+									"top": 148,
 									"width": 10,
 									"height": 10
 								},
@@ -10975,7 +10957,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
 											"left": 197,
-											"top": 323,
+											"top": 283,
 											"width": 231,
 											"height": 13,
 											"text": "+SsmSha512(): SsmSha512Like",
@@ -10985,7 +10967,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 192,
-									"top": 318,
+									"top": 278,
 									"width": 241,
 									"height": 23
 								},
@@ -11002,7 +10984,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": -192,
-									"top": 188,
+									"top": 148,
 									"width": 10,
 									"height": 10
 								},
@@ -11019,7 +11001,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": -192,
-									"top": 188,
+									"top": 148,
 									"width": 10,
 									"height": 10
 								}
@@ -11028,7 +11010,7 @@
 							"font": "Arial;13;0",
 							"containerChangeable": true,
 							"left": 192,
-							"top": 280,
+							"top": 240,
 							"width": 241,
 							"height": 61,
 							"stereotypeDisplay": "decoration-label",
@@ -11071,7 +11053,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 478,
-									"top": 147,
+									"top": 119,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -11092,7 +11074,7 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"left": 493,
-									"top": 147,
+									"top": 119,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -11113,7 +11095,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 449,
-									"top": 148,
+									"top": 120,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -11133,7 +11115,7 @@
 									},
 									"font": "Arial;13;0",
 									"left": 472,
-									"top": 135,
+									"top": 120,
 									"width": 115.9716796875,
 									"height": 13,
 									"alpha": 1.1902899445933879,
@@ -11156,7 +11138,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 492,
-									"top": 138,
+									"top": 123,
 									"height": 13,
 									"alpha": 0.7853981633974483,
 									"distance": 40,
@@ -11177,7 +11159,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 451,
-									"top": 131,
+									"top": 116,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 25,
@@ -11198,7 +11180,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 479,
-									"top": 160,
+									"top": 120,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -11218,7 +11200,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 492,
-									"top": 157,
+									"top": 117,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -11238,7 +11220,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 451,
-									"top": 164,
+									"top": 124,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 25,
@@ -11286,7 +11268,7 @@
 							"tail": {
 								"$ref": "AAAAAAGaQCFj4D9L0Bs="
 							},
-							"points": "464:116;464:192",
+							"points": "464:101;464:152",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaQCTEdEE9U4U="
@@ -11352,7 +11334,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": 501,
-											"top": 285,
+											"top": 245,
 											"width": 263,
 											"height": 13,
 											"text": "«interface»"
@@ -11366,7 +11348,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;3",
 											"left": 501,
-											"top": 300,
+											"top": 260,
 											"width": 263,
 											"height": 13,
 											"text": "HsmEd25519ClassLike"
@@ -11381,7 +11363,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": 698,
-											"top": -816,
+											"top": -896,
 											"width": 171.96435546875,
 											"height": 13,
 											"text": "(from Agents Package Model)"
@@ -11396,7 +11378,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;0",
 											"left": 698,
-											"top": -816,
+											"top": -896,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
@@ -11404,7 +11386,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 496,
-									"top": 280,
+									"top": 240,
 									"width": 273,
 									"height": 38,
 									"stereotypeLabel": {
@@ -11433,7 +11415,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 349,
-									"top": -408,
+									"top": -448,
 									"width": 10,
 									"height": 10
 								},
@@ -11459,7 +11441,7 @@
 											"fillColor": "#d8f2ff",
 											"font": "Arial;13;2",
 											"left": 501,
-											"top": 323,
+											"top": 283,
 											"width": 287,
 											"height": 13,
 											"text": "+HsmEd25519(device: string): HsmEd25519Like",
@@ -11469,7 +11451,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 496,
-									"top": 318,
+									"top": 278,
 									"width": 297,
 									"height": 23
 								},
@@ -11486,7 +11468,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 349,
-									"top": -408,
+									"top": -448,
 									"width": 10,
 									"height": 10
 								},
@@ -11503,7 +11485,7 @@
 									"fillColor": "#d8f2ff",
 									"font": "Arial;13;0",
 									"left": 349,
-									"top": -408,
+									"top": -448,
 									"width": 10,
 									"height": 10
 								}
@@ -11512,7 +11494,7 @@
 							"font": "Arial;13;0",
 							"containerChangeable": true,
 							"left": 496,
-							"top": 280,
+							"top": 240,
 							"width": 297,
 							"height": 61,
 							"stereotypeDisplay": "decoration-label",
@@ -14340,7 +14322,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaPJ9deB6Whfw="
 							},
-							"name": "SsmP1Class",
+							"name": "SsmSha512Class",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -14361,7 +14343,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaPJ9deB6Whfw="
 							},
-							"name": "HsmP1Class",
+							"name": "HsmEd25519Class",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -14371,27 +14353,6 @@
 									},
 									"type": {
 										"$ref": "AAAAAAGaQCxbgWtcuYw="
-									},
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGaQDUizny2cic=",
-							"_parent": {
-								"$ref": "AAAAAAGaPJ9deB6Whfw="
-							},
-							"name": "TsmP1Class",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGaQDUizny3ppw=",
-									"_parent": {
-										"$ref": "AAAAAAGaQDUizny2cic="
-									},
-									"type": {
-										"$ref": "AAAAAAGaQC8P9GwQ8C0="
 									},
 									"direction": "return"
 								}
@@ -16628,7 +16589,7 @@
 											"top": 94,
 											"width": 151,
 											"height": 13,
-											"text": "documents"
+											"text": "components"
 										},
 										{
 											"_type": "LabelView",
@@ -16968,7 +16929,7 @@
 											"visible": false,
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;0",
-											"left": -178,
+											"left": -322,
 											"top": -164,
 											"height": 13
 										},
@@ -16980,9 +16941,9 @@
 											},
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;1",
-											"left": 245,
+											"left": 173,
 											"top": 31,
-											"width": 471,
+											"width": 615,
 											"height": 13,
 											"text": "Agent Constructors"
 										},
@@ -16995,7 +16956,7 @@
 											"visible": false,
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;0",
-											"left": -178,
+											"left": -322,
 											"top": -164,
 											"width": 174.12890625,
 											"height": 13,
@@ -17010,7 +16971,7 @@
 											"visible": false,
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;0",
-											"left": -178,
+											"left": -322,
 											"top": -164,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -17018,9 +16979,9 @@
 									],
 									"fillColor": "#ffd8ff",
 									"font": "Arial;13;0",
-									"left": 240,
+									"left": 168,
 									"top": 24,
-									"width": 481,
+									"width": 625,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGaRav90fF4qJE="
@@ -17047,7 +17008,7 @@
 									"visible": false,
 									"fillColor": "#ffd8ff",
 									"font": "Arial;13;0",
-									"left": 240,
+									"left": 168,
 									"top": 49,
 									"width": 472.49658203125,
 									"height": 10
@@ -17073,11 +17034,11 @@
 											},
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;0",
-											"left": 245,
+											"left": 173,
 											"top": 54,
-											"width": 471,
+											"width": 615,
 											"height": 13,
-											"text": "+DigitalNotary(directory: string, ssm: Trusted, hsm: Hardened): DigitalNotaryLike",
+											"text": "+DigitalNotary(owner: TagLike, ssm: Trusted, hsm: Hardened, certificate: CitationLike): DigitalNotaryLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -17091,11 +17052,11 @@
 											},
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;0",
-											"left": 245,
+											"left": 173,
 											"top": 69,
-											"width": 471,
+											"width": 615,
 											"height": 13,
-											"text": "+HsmP1(device: string): HsmEd25519Like",
+											"text": "+HsmEd25519(device: string): HsmEd25519Like",
 											"horizontalAlignment": 0
 										},
 										{
@@ -17109,38 +17070,20 @@
 											},
 											"fillColor": "#ffd8ff",
 											"font": "Arial;13;0",
-											"left": 245,
+											"left": 173,
 											"top": 84,
-											"width": 471,
+											"width": 615,
 											"height": 13,
-											"text": "+SsmP1(): SsmSha512Like",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGaRav91fGlq38=",
-											"_parent": {
-												"$ref": "AAAAAAGaRav90fF9SJQ="
-											},
-											"model": {
-												"$ref": "AAAAAAGaRarY0PFmkYA="
-											},
-											"fillColor": "#ffd8ff",
-											"font": "Arial;13;0",
-											"left": 245,
-											"top": 99,
-											"width": 471,
-											"height": 13,
-											"text": "+TsmP1(directory: string): SsmSha512Like",
+											"text": "+SsmSha512(): SsmSha512Like",
 											"horizontalAlignment": 0
 										}
 									],
 									"fillColor": "#ffd8ff",
 									"font": "Arial;13;0",
-									"left": 240,
+									"left": 168,
 									"top": 49,
-									"width": 481,
-									"height": 68
+									"width": 625,
+									"height": 53
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -17154,7 +17097,7 @@
 									"visible": false,
 									"fillColor": "#ffd8ff",
 									"font": "Arial;13;0",
-									"left": -89,
+									"left": -161,
 									"top": -82,
 									"width": 10,
 									"height": 10
@@ -17171,7 +17114,7 @@
 									"visible": false,
 									"fillColor": "#ffd8ff",
 									"font": "Arial;13;0",
-									"left": -89,
+									"left": -161,
 									"top": -82,
 									"width": 10,
 									"height": 10
@@ -17180,10 +17123,10 @@
 							"fillColor": "#ffd8ff",
 							"font": "Arial;13;0",
 							"containerChangeable": true,
-							"left": 240,
+							"left": 168,
 							"top": 24,
-							"width": 481,
-							"height": 97,
+							"width": 625,
+							"height": 81,
 							"nameCompartment": {
 								"$ref": "AAAAAAGaRav90fF3Whc="
 							},
@@ -17231,7 +17174,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;0",
 											"left": 58,
-											"top": -444,
+											"top": -476,
 											"height": 13
 										},
 										{
@@ -17243,10 +17186,10 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;1",
 											"left": 357,
-											"top": 159,
+											"top": 143,
 											"width": 247,
 											"height": 13,
-											"text": "Document Constructors"
+											"text": "Component Constructors"
 										},
 										{
 											"_type": "LabelView",
@@ -17258,7 +17201,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;0",
 											"left": 58,
-											"top": -444,
+											"top": -476,
 											"width": 174.12890625,
 											"height": 13,
 											"text": "(from Module Package Model)"
@@ -17273,7 +17216,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;0",
 											"left": 58,
-											"top": -444,
+											"top": -476,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
@@ -17281,7 +17224,7 @@
 									"fillColor": "#ffd8d8",
 									"font": "Arial;13;0",
 									"left": 352,
-									"top": 152,
+									"top": 136,
 									"width": 257,
 									"height": 25,
 									"stereotypeLabel": {
@@ -17310,7 +17253,7 @@
 									"fillColor": "#ffd8d8",
 									"font": "Arial;13;0",
 									"left": 352,
-									"top": 177,
+									"top": 161,
 									"width": 158.7890625,
 									"height": 10
 								},
@@ -17336,7 +17279,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;2",
 											"left": 357,
-											"top": 182,
+											"top": 166,
 											"width": 247,
 											"height": 13,
 											"text": "+Certificate(value: ...any): CertificateLike",
@@ -17354,7 +17297,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;2",
 											"left": 357,
-											"top": 197,
+											"top": 181,
 											"width": 247,
 											"height": 13,
 											"text": "+Citation(value: ...any): CitationLike",
@@ -17372,7 +17315,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;2",
 											"left": 357,
-											"top": 212,
+											"top": 196,
 											"width": 247,
 											"height": 13,
 											"text": "+Credential(value: ...any): CredentialLike",
@@ -17390,7 +17333,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;2",
 											"left": 357,
-											"top": 227,
+											"top": 211,
 											"width": 247,
 											"height": 13,
 											"text": "+Document(value: ...any): DocumentLike",
@@ -17408,7 +17351,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;2",
 											"left": 357,
-											"top": 242,
+											"top": 226,
 											"width": 247,
 											"height": 13,
 											"text": "+Draft(value: ...any): DraftLike",
@@ -17426,7 +17369,7 @@
 											"fillColor": "#ffd8d8",
 											"font": "Arial;13;2",
 											"left": 357,
-											"top": 257,
+											"top": 241,
 											"width": 247,
 											"height": 13,
 											"text": "+Seal(value: ...any): SealLike",
@@ -17436,7 +17379,7 @@
 									"fillColor": "#ffd8d8",
 									"font": "Arial;13;0",
 									"left": 352,
-									"top": 177,
+									"top": 161,
 									"width": 257,
 									"height": 98
 								},
@@ -17453,7 +17396,7 @@
 									"fillColor": "#ffd8d8",
 									"font": "Arial;13;0",
 									"left": 29,
-									"top": -222,
+									"top": -238,
 									"width": 10,
 									"height": 10
 								},
@@ -17470,7 +17413,7 @@
 									"fillColor": "#ffd8d8",
 									"font": "Arial;13;0",
 									"left": 29,
-									"top": -222,
+									"top": -238,
 									"width": 10,
 									"height": 10
 								}
@@ -17479,7 +17422,7 @@
 							"font": "Arial;13;0",
 							"containerChangeable": true,
 							"left": 352,
-							"top": 152,
+							"top": 136,
 							"width": 257,
 							"height": 123,
 							"nameCompartment": {
@@ -17515,7 +17458,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaPIJLNh33U7Q="
 							},
-							"name": "documents"
+							"name": "components"
 						},
 						{
 							"_type": "UMLPackage",
@@ -17576,8 +17519,10 @@
 									"_parent": {
 										"$ref": "AAAAAAGaRane8vFHTyE="
 									},
-									"name": "directory",
-									"type": "string"
+									"name": "owner",
+									"type": {
+										"$ref": "AAAAAAGaQYf70ZHIRDU="
+									}
 								},
 								{
 									"_type": "UMLParameter",
@@ -17600,6 +17545,17 @@
 									"type": {
 										"$ref": "AAAAAAGaP5A0rR6wIQY="
 									}
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGaSglp8z18TTU=",
+									"_parent": {
+										"$ref": "AAAAAAGaRane8vFHTyE="
+									},
+									"name": "certificate",
+									"type": {
+										"$ref": "AAAAAAGaP/JH9iOPY2E="
+									}
 								}
 							]
 						},
@@ -17609,7 +17565,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaPJZmKR6MlEw="
 							},
-							"name": "HsmP1",
+							"name": "HsmEd25519",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -17639,7 +17595,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaPJZmKR6MlEw="
 							},
-							"name": "SsmP1",
+							"name": "SsmSha512",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -17653,36 +17609,6 @@
 									"direction": "return"
 								}
 							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGaRarY0PFmkYA=",
-							"_parent": {
-								"$ref": "AAAAAAGaPJZmKR6MlEw="
-							},
-							"name": "TsmP1",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGaRarY0PFnjQ8=",
-									"_parent": {
-										"$ref": "AAAAAAGaRarY0PFmkYA="
-									},
-									"type": {
-										"$ref": "AAAAAAGaQApSnTLvoII="
-									},
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGaRarY0PFopIs=",
-									"_parent": {
-										"$ref": "AAAAAAGaRarY0PFmkYA="
-									},
-									"name": "directory",
-									"type": "string"
-								}
-							]
 						}
 					]
 				},
@@ -17692,7 +17618,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGaPHm77h3UL/A="
 					},
-					"name": "Document Constructors",
+					"name": "Component Constructors",
 					"operations": [
 						{
 							"_type": "UMLOperation",
