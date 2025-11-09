@@ -9920,9 +9920,9 @@
 										"$ref": "AAAAAAGaaWM5eCk7hik="
 									},
 									"font": "Arial;13;0",
-									"left": 465,
+									"left": 464,
 									"top": 143,
-									"width": 5.05908203125,
+									"width": 6.5,
 									"height": 13,
 									"alpha": -5.368084814439191,
 									"distance": 16.401219466856727,
@@ -16154,6 +16154,36 @@
 							"headQualifiersCompartment": {
 								"$ref": "AAAAAAGaQFCb0hOqpiE="
 							}
+						},
+						{
+							"_type": "UMLTextBoxView",
+							"_id": "AAAAAAGaalhEnUiKLA8=",
+							"_parent": {
+								"$ref": "AAAAAAGaQEYaPRCSUOQ="
+							},
+							"lineColor": "#ffffff",
+							"fontColor": "#ffffff",
+							"font": "Arial;13;0",
+							"left": 15,
+							"top": 13,
+							"width": 81,
+							"height": 33,
+							"text": "Filler"
+						},
+						{
+							"_type": "UMLTextBoxView",
+							"_id": "AAAAAAGaalhEnUiLOkE=",
+							"_parent": {
+								"$ref": "AAAAAAGaQEYaPRCSUOQ="
+							},
+							"lineColor": "#ffffff",
+							"fontColor": "#ffffff",
+							"font": "Arial;13;0",
+							"left": 847,
+							"top": 13,
+							"width": 81,
+							"height": 33,
+							"text": "Filler"
 						}
 					]
 				}
