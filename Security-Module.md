@@ -10,7 +10,9 @@ are used to generate a notary seal for a document that certifies its validity
 and allows others to verify that validity using the cited public notary
 certificate.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/DigitalNotaryClassDiagram.jpg)
+![SSM UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/SsmSha512ClassDiagram.jpg)
+
+![HSM UML Diagram](https://raw.githubusercontent.com/wiki/bali-nebula/go-digital-notary/docs/images/HsmEd25519ClassDiagram.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
